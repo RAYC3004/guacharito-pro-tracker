@@ -1,5 +1,5 @@
 📊 REPORTE DE BACKTESTING: LA PRUEBA DE FUEGO 📊
-Analizado el: 31-12-2026
+Analizado el: 01-01-2027
 ==================================================
 
 🔍 Total de 'Alertas Rojas' históricas detectadas: 111
